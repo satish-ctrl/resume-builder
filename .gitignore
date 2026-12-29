@@ -34,3 +34,16 @@ build/
 
 # Spring Boot config (secrets)
 src/main/resources/application.properties
+
+# Local configuration and secrets — never commit these
+application.properties
+application-*.properties
+!application.properties.example
+.env
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# IDE folders
+.idea/
