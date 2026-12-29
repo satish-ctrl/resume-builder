@@ -6,7 +6,7 @@
 
 - [ ] **File 1: application.properties**
   - [x] Updated JWT secret key from plain text to Base64-encoded
-  - [x] Key changed to: `aGVsbG9fdGhpcyBpcyBhIHNlY3JldCBrZXkgZm9yIEpXVA==`
+  - [x] Key changed to: [REDACTED - keep the real value only in local application.properties, never commit it]
   - [x] Verified the change in file
 
 - [ ] **File 2: JwtUtil.java**
